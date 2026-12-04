@@ -949,11 +949,11 @@
     },
     "gdE4pRzI": {
       "app_name": "Discord",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-21"
+      "last_modify": "2026-12-04"
     },
     "EOPEVoDA": {
       "app_name": "Documents by Readdle",
@@ -1101,11 +1101,11 @@
     },
     "njVWbUm0": {
       "app_name": "Facebook Messenger",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-04"
     },
     "GFoIW08E": {
       "app_name": "faced.io",
@@ -4663,11 +4663,11 @@
     },
     "Sq8bYSnJ": {
       "app_name": "Duolingo",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-02"
+      "last_modify": "2026-12-04"
     },
     "KxmTfa2j": {
       "app_name": "HappySteps",
@@ -6145,11 +6145,11 @@
     },
     "Hm0miNz8": {
       "app_name": "抖音",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-12-04"
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
@@ -6453,11 +6453,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-28"
+      "last_modify": "2026-12-04"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告自动记账软件 &amp; 预算 &amp; 资产管理",
@@ -6857,19 +6857,19 @@
     },
     "i6TcrR2L": {
       "app_name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-04"
     },
     "N1MkckuA": {
       "app_name": "腾讯地图-AI路线规划,导航公交打车地铁出行",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-01"
+      "last_modify": "2026-12-04"
     },
     "nRiAaxNf": {
       "app_name": "翼支付",
