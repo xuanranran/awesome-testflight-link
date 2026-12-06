@@ -1461,11 +1461,11 @@
     },
     "LPQmtkUs": {
       "app_name": "Google Chrome",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-06"
     },
     "xajXBrHT": {
       "app_name": "Grape for GitHub",
@@ -4847,11 +4847,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-06"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -6153,11 +6153,11 @@
     },
     "TX6YlL2B": {
       "app_name": "迅雷浏览器",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-06"
     },
     "C9b7GypS": {
       "app_name": "高德地图-高德打车,导航公交地铁出行",
@@ -6453,11 +6453,11 @@
     },
     "MnsYnB0s": {
       "app_name": "TikTok -Global Video Community",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-06"
     },
     "gFZnVU2t": {
       "app_name": "钱迹记账-无广告自动记账软件 &amp; 预算 &amp; 资产管理",
@@ -6495,12 +6495,12 @@
     },
     "q6gm0qgr": {
       "app_name": "VLC media player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-03-17"
+      "last_modify": "2026-12-06"
     },
     "64yNbkhM": {
       "app_name": "Studious: Focus Timer",
@@ -7001,11 +7001,11 @@
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-06"
     },
     "SqNPfdxq": {
       "app_name": "Swiftfin",
@@ -7820,12 +7820,12 @@
     },
     "Dtc4ZCFu": {
       "app_name": "Accretion: The Vein",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-06"
     },
     "YD6CKdCj": {
       "app_name": "Ralphy",
@@ -7919,11 +7919,11 @@
     },
     "5yWqNvbx": {
       "app_name": "HLSDownloader",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-11"
+      "last_modify": "2026-12-06"
     },
     "mcMmeWBb": {
       "app_name": "Loopily: ADHD Routine Timer",
@@ -8044,11 +8044,11 @@
     },
     "xcNYxzp1": {
       "app_name": "Life Metro",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-06"
+      "last_modify": "2026-12-06"
     },
     "ZCYJDb5z": {
       "app_name": "ZenMark",
