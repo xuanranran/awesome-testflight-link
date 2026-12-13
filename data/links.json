@@ -1101,11 +1101,11 @@
     },
     "njVWbUm0": {
       "app_name": "Facebook Messenger",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "GFoIW08E": {
       "app_name": "faced.io",
@@ -4903,11 +4903,11 @@
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-13"
     },
     "lNC9vsQM": {
       "app_name": "Icon Simulator beta",
@@ -5505,11 +5505,11 @@
     },
     "vkLIflUJ": {
       "app_name": "Windows App Mobile",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-11"
+      "last_modify": "2026-12-13"
     },
     "hw76phYi": {
       "app_name": "Microsoft Word",
@@ -6009,11 +6009,11 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl. beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-24"
+      "last_modify": "2026-12-13"
     },
     "R5FNGUl3": {
       "app_name": "QQ beta",
@@ -6121,11 +6121,11 @@
     },
     "iSTXkF4K": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "dTUO1uyt": {
       "app_name": "番茄小说 - 热门短剧全本小说电子书阅读器",
@@ -6307,11 +6307,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-13"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6495,12 +6495,12 @@
     },
     "q6gm0qgr": {
       "app_name": "VLC media player",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "64yNbkhM": {
       "app_name": "Studious: Focus Timer",
@@ -6670,11 +6670,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "cjHQ9k71": {
       "app_name": "PowerNFC",
@@ -7351,12 +7351,12 @@
     },
     "YjeGMQBA": {
       "app_name": "Orca IDE",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-13"
     },
     "TnB7zcye": {
       "app_name": "FlipTalk - Reverse Your Speech",
@@ -7673,11 +7673,11 @@
     },
     "27Ers3Td": {
       "app_name": "Spektra IPTV Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-13"
     },
     "QEGVeTvn": {
       "app_name": "Cerebri",
@@ -8044,11 +8044,11 @@
     },
     "xcNYxzp1": {
       "app_name": "Life Metro",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-06"
+      "last_modify": "2026-12-13"
     },
     "ZCYJDb5z": {
       "app_name": "ZenMark",
