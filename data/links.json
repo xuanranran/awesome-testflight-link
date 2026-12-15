@@ -1085,11 +1085,11 @@
     },
     "C1a3MRG4": {
       "app_name": "Facebook",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-15"
     },
     "UqEC1ibq": {
       "app_name": "Facebook Light",
@@ -1493,11 +1493,11 @@
     },
     "v29eXz9t": {
       "app_name": "Grocery-Smart Grocery List",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "5k0dF9zs": {
       "app_name": "GROM - Get Rid of Minions",
@@ -2101,11 +2101,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Office",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "LtgPLzrQ": {
       "app_name": "Microsoft OneDrive",
@@ -4007,11 +4007,11 @@
     },
     "l72L1OK3": {
       "app_name": "waipu.tv",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "wx9CLYdl": {
       "app_name": "Wall am I",
@@ -4847,11 +4847,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-12"
+      "last_modify": "2026-12-15"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -4967,11 +4967,11 @@
     },
     "pLmKZJKw": {
       "app_name": "TikTok",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "1KDD1Gqr": {
       "app_name": "Peerlist",
@@ -5689,11 +5689,11 @@
     },
     "pm1jk978": {
       "app_name": "iCost记账-快速简洁好用的记账理财助手&amp;记账软件",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-11-13"
+      "last_modify": "2026-12-15"
     },
     "ONuHkBRv": {
       "app_name": "Maxthon Cloud Web Browser",
@@ -6009,11 +6009,11 @@
     },
     "2LslNUOW": {
       "app_name": "Weibo intl. beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "R5FNGUl3": {
       "app_name": "QQ beta",
@@ -6388,11 +6388,11 @@
     },
     "2oZuwSHJ": {
       "app_name": "Angel Live - tvOS",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "tvos"
       ],
-      "last_modify": "2026-12-05"
+      "last_modify": "2026-12-15"
     },
     "4GWAwNsU": {
       "app_name": "Focus – Productivity Timer",
@@ -6993,11 +6993,11 @@
     },
     "iT3Y716Q": {
       "app_name": "TikTok -Global Video Community",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "TH2TrW13": {
       "app_name": "TikTok -Global Video Community",
@@ -7231,12 +7231,12 @@
     },
     "EGSsGRn7": {
       "app_name": "CoMaps",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "MJYg86PA": {
       "app_name": "WhoWhom",
@@ -7481,11 +7481,11 @@
     },
     "VNduyVTG": {
       "app_name": "OldOS 17",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-03"
+      "last_modify": "2026-12-15"
     },
     "yYr8c38A": {
       "app_name": "Merixa",
@@ -7673,11 +7673,11 @@
     },
     "27Ers3Td": {
       "app_name": "Spektra IPTV Player",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2026-12-15"
     },
     "QEGVeTvn": {
       "app_name": "Cerebri",
@@ -8023,7 +8023,7 @@
     },
     "jTWDHuZE": {
       "app_name": "Yattee",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados",
@@ -8031,7 +8031,7 @@
         "tvos",
         "visionos"
       ],
-      "last_modify": "2026-12-09"
+      "last_modify": "2026-12-15"
     },
     "P2WqdUYS": {
       "app_name": "Oxbit",
