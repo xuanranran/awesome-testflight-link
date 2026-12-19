@@ -69,11 +69,11 @@
     },
     "WHIbsose": {
       "app_name": "Caffeine Utility",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-11-30"
+      "last_modify": "2026-12-19"
     },
     "Dm6lqUW7": {
       "app_name": "Shapr3D",
@@ -3623,11 +3623,11 @@
     },
     "eP0BTwVi": {
       "app_name": "Television Time",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-11-21"
+      "last_modify": "2026-12-19"
     },
     "MnuClabg": {
       "app_name": "Termius – SSH client",
@@ -4407,11 +4407,11 @@
     },
     "YSo8aVCS": {
       "app_name": "Notion",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-16"
+      "last_modify": "2026-12-19"
     },
     "ky5bRwMY": {
       "app_name": "Chanyan",
@@ -4559,11 +4559,11 @@
     },
     "gPYINGCJ": {
       "app_name": "Keka",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-10"
+      "last_modify": "2026-12-19"
     },
     "66c1wW8y": {
       "app_name": "Mammoth: for Mastodon",
@@ -4847,11 +4847,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-18"
+      "last_modify": "2026-12-19"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -5065,11 +5065,11 @@
     },
     "QkU4VS1s": {
       "app_name": "Microsoft Outlook",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-18"
+      "last_modify": "2026-12-19"
     },
     "o85e2EHN": {
       "app_name": "Voqab - Vocabulary Training App",
@@ -5281,11 +5281,11 @@
     },
     "eO265vw7": {
       "app_name": "Grindr - Gay Dating & Chat",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-18"
+      "last_modify": "2026-12-19"
     },
     "2NZLBFyb": {
       "app_name": "Monzo Bank - Mobile Banking",
@@ -6307,11 +6307,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-17"
+      "last_modify": "2026-12-19"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
