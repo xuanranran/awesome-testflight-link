@@ -661,11 +661,11 @@
     },
     "E7AnyPlA": {
       "app_name": "Cheatsheet",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-27"
+      "last_modify": "2026-12-29"
     },
     "K120Muoy": {
       "app_name": "Chirp for",
@@ -1349,11 +1349,11 @@
     },
     "vbfCKamq": {
       "app_name": "FRITZ!App WLAN",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-27"
+      "last_modify": "2026-12-29"
     },
     "bZIZeB4N": {
       "app_name": "Fugl",
@@ -4607,11 +4607,11 @@
     },
     "e7mCOEeg": {
       "app_name": "Deezer",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-25"
+      "last_modify": "2026-12-29"
     },
     "cw8X7LeO": {
       "app_name": "Katunizer",
@@ -5145,11 +5145,11 @@
     },
     "syX6IOJF": {
       "app_name": "Life360: Find Friends & Family beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-27"
+      "last_modify": "2026-12-29"
     },
     "PxpSW79P": {
       "app_name": "Shadow PC beta",
@@ -5689,11 +5689,11 @@
     },
     "pm1jk978": {
       "app_name": "iCost记账-快速简洁好用的记账理财助手&amp;记账软件",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "macos"
       ],
-      "last_modify": "2026-12-27"
+      "last_modify": "2026-12-29"
     },
     "ONuHkBRv": {
       "app_name": "Maxthon Cloud Web Browser",
@@ -5777,11 +5777,11 @@
     },
     "5MWjLpYl": {
       "app_name": "微信读书",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-28"
+      "last_modify": "2026-12-29"
     },
     "LeuKqKYX": {
       "app_name": "捷径社区",
@@ -6049,19 +6049,19 @@
     },
     "ZILJgZhU": {
       "app_name": "抖音",
-      "status": "Y",
-      "tables": [
-        "ios"
-      ],
-      "last_modify": "2026-12-28"
-    },
-    "Rfr1mzqS": {
-      "app_name": "红果短剧 - 海量热门短剧随心看",
       "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-24"
+      "last_modify": "2026-12-29"
+    },
+    "Rfr1mzqS": {
+      "app_name": "红果短剧 - 海量热门短剧随心看",
+      "status": "Y",
+      "tables": [
+        "ios"
+      ],
+      "last_modify": "2026-12-29"
     },
     "mAE3jS7i": {
       "app_name": "豆包",
@@ -6185,11 +6185,11 @@
     },
     "JfpY3pHe": {
       "app_name": "闲鱼",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-21"
+      "last_modify": "2026-12-29"
     },
     "u07lq6bj": {
       "app_name": "喜马拉雅FM",
