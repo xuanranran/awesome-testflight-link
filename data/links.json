@@ -1133,11 +1133,11 @@
     },
     "ynrJI46U": {
       "app_name": "Feedbin",
-      "status": "N",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-08-13"
+      "last_modify": "2027-01-02"
     },
     "ceqvetXz": {
       "app_name": "Feedelio",
@@ -1165,11 +1165,11 @@
     },
     "YBFNq1bw": {
       "app_name": "Feeds - All the Web, One Feed",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-09-09"
+      "last_modify": "2027-01-02"
     },
     "poQA1Iml": {
       "app_name": "Fenix for",
@@ -2101,11 +2101,11 @@
     },
     "eHAKJBtM": {
       "app_name": "Microsoft Office",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01"
+      "last_modify": "2027-01-02"
     },
     "LtgPLzrQ": {
       "app_name": "Microsoft OneDrive",
@@ -2910,11 +2910,11 @@
     },
     "mwhcPqxJ": {
       "app_name": "Quizlet",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01"
+      "last_modify": "2027-01-02"
     },
     "rMvVgTFC": {
       "app_name": "R.I.D.E",
@@ -4007,11 +4007,11 @@
     },
     "l72L1OK3": {
       "app_name": "waipu.tv",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-02"
     },
     "wx9CLYdl": {
       "app_name": "Wall am I",
@@ -4847,11 +4847,11 @@
     },
     "KNyadcIZ": {
       "app_name": "Microsoft Loop beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01"
+      "last_modify": "2027-01-02"
     },
     "8oUnDzMQ": {
       "app_name": "Xbox Family Settings beta",
@@ -4895,11 +4895,11 @@
     },
     "9KR0Xx7E": {
       "app_name": "和风天气 - 可视化天气 beta",
-      "status": "F",
+      "status": "Y",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-14"
+      "last_modify": "2027-01-02"
     },
     "PMfu4nmW": {
       "app_name": "AdGuard  — adblock&privacy beta",
@@ -5561,11 +5561,11 @@
     },
     "qC1ZnReJ": {
       "app_name": "Minecraft Preview",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01"
+      "last_modify": "2027-01-02"
     },
     "0trOIdJj": {
       "app_name": "Locus",
@@ -6057,11 +6057,11 @@
     },
     "Rfr1mzqS": {
       "app_name": "红果短剧 - 海量热门短剧随心看",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-29"
+      "last_modify": "2027-01-02"
     },
     "mAE3jS7i": {
       "app_name": "豆包",
@@ -6307,11 +6307,11 @@
     },
     "k4JX7jYx": {
       "app_name": "Drippi: Liquid Timer",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01"
+      "last_modify": "2027-01-02"
     },
     "ew2SUX7n": {
       "app_name": "Eimi: Daily Cards",
@@ -6670,11 +6670,11 @@
     },
     "406CXlN8": {
       "app_name": "微信输入法",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-12-28"
+      "last_modify": "2027-01-02"
     },
     "cjHQ9k71": {
       "app_name": "PowerNFC",
@@ -7893,12 +7893,12 @@
     },
     "eCSAAcQF": {
       "app_name": "Glimshelf",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios",
         "ipados"
       ],
-      "last_modify": "2026-12-31"
+      "last_modify": "2027-01-02"
     },
     "ze5Bhrkc": {
       "app_name": "Burden: Purchase Check",
@@ -8079,11 +8079,11 @@
     },
     "XAAG82hb": {
       "app_name": "Clone Hero",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2026-10-08"
+      "last_modify": "2027-01-02"
     },
     "5JGCZpxt": {
       "app_name": "Anvil – Offline AI Assistant",
@@ -8119,11 +8119,11 @@
     },
     "EnFsKYQ1": {
       "app_name": "OpenCode",
-      "status": "Y",
+      "status": "F",
       "tables": [
         "ios"
       ],
-      "last_modify": "2027-01-01"
+      "last_modify": "2027-01-02"
     },
     "TBxWaPBr": {
       "app_name": "Spohad",
